@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/sumansaurabh2640/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sumansaurabh2640/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sumansaurabh2640/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/sumansaurabh2640/leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/sumansaurabh2640/leetcode/tree/master/0367-valid-perfect-square) |
 | [0400-nth-digit](https://github.com/sumansaurabh2640/leetcode/tree/master/0400-nth-digit) |
 | [0441-arranging-coins](https://github.com/sumansaurabh2640/leetcode/tree/master/0441-arranging-coins) |
@@ -845,4 +846,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sumansaurabh2640/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sumansaurabh2640/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
